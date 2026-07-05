@@ -17,9 +17,9 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 1, filename: KR4b0027_001.yaml, hash: 'sha256:9beef4ffe2db01c8c231b97a6242c7047988872a49c371471039bbd265b0f49d'}
+  - {seq: 1, filename: KR4b0027_001.yaml, hash: 'sha256:775a2a31ccd7124240eeb00bbe734dee4f663fe07feb46f7356c8f9935394699'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR4b0027_001.markers.yaml, hash: 'sha256:90c908e859aa38f3b83ebba59fe4176f0f7f02ee3a297b492b632a437352255e'}
+  - {seq: 1, role: markers, filename: assets/KR4b0027_001.markers.yaml, hash: 'sha256:cd58171c2f54686ce42c62c6a2fe95b49b46f779210101d043b3d88fbaf2be11'}
 table_of_contents:
 - ref:
     seq: 1
@@ -31,7 +31,4 @@ table_of_contents:
   label: 卷一
   type: section
   level: 1
-hash: sha256:50ded37408355c7eab576eb5fe00dfb5cbc49e51144f9382014b152d07aa99e0
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:11919247ba530ff1c808771f5a3f9156bc54e2649c20ed0e9a1ee00600f85bd2

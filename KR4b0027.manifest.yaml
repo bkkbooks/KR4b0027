@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR4b0027/v1
 canonical_location: https://kanripo.org/bkk/KR4b0027/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 杜征南集一卷
   identifiers:
@@ -17,9 +17,9 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 1, filename: KR4b0027_001.yaml, hash: 'sha256:775a2a31ccd7124240eeb00bbe734dee4f663fe07feb46f7356c8f9935394699'}
+  - {seq: 1, filename: KR4b0027_001.yaml, hash: 'sha256:170989740b07440bed89b02ef45bc22b1c279f70b5ff031716736491094aa0ce'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR4b0027_001.markers.yaml, hash: 'sha256:cd58171c2f54686ce42c62c6a2fe95b49b46f779210101d043b3d88fbaf2be11'}
+  - {seq: 1, role: markers, filename: assets/KR4b0027_001.markers.yaml, hash: 'sha256:0fd1ee11251685d310cfef92a94fd19ce1ec1b63972b30e1ecd4c6079a7f8878'}
 table_of_contents:
 - ref:
     seq: 1
@@ -31,4 +31,7 @@ table_of_contents:
   label: 卷一
   type: section
   level: 1
-hash: sha256:11919247ba530ff1c808771f5a3f9156bc54e2649c20ed0e9a1ee00600f85bd2
+hash: sha256:a63aa86366452cfd17f7137592a21095ddd8a60493de4af18e183ff0eaa5c8d3
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
